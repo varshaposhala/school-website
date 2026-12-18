@@ -1,0 +1,869 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>St. Mary's High School, Narsampet</title>
+<meta name="description" content="St. Mary's High School, Narsampet, Warangal. A co-educational Catholic Christian minority institution managed by the Sisters of St. Anne. Nursery to Class 10. Admissions open.">
+<meta name="theme-color" content="#102358">
+<link rel="icon" href="https://stmaryshighschoolnspt.in/wp-content/uploads/2021/03/icon-stmarys-high-school-narsampet-32.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#102358; --marian:#1B3A8A; --royal:#2D5BD0; --rule:#D3DEF3; --wash:#F0F4FB;
+  --paper:#FFFFFF; --ink:#18203A; --muted:#55627E; --marigold:#F5B312;
+  --serif:"Young Serif",Georgia,serif; --sans:"Figtree",system-ui,sans-serif; --wrap:1180px;
+  --r-lg:18px; --r-md:12px; --r-sm:8px;
+  --lift:0 22px 44px -28px rgba(16,35,88,.55);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);font-size:1.0625rem;line-height:1.65;color:var(--ink);background:var(--paper)}
+body.lock{overflow:hidden}
+img{max-width:100%;display:block}
+a{color:var(--royal)}
+:focus-visible{outline:3px solid var(--marigold);outline-offset:3px;border-radius:2px}
+.wrap{width:min(var(--wrap),100% - 2.5rem);margin-inline:auto}
+h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.15;color:var(--marian)}
+h2{font-size:clamp(1.9rem,3.4vw,2.6rem);margin-bottom:1.1rem}
+section h2::after{content:"";display:block;width:56px;height:4px;border-radius:4px;background:var(--marigold);margin-top:.7rem}
+h3{font-size:1.28rem;margin-bottom:.4rem}
+p{max-width:68ch}
+.lede{font-size:1.15rem;color:var(--muted)}
+.skip{position:absolute;left:-999px;top:0;background:var(--marigold);color:var(--ink);padding:.6rem 1rem;z-index:200}
+.skip:focus{left:1rem}
+.btn{display:inline-block;font-family:var(--sans);font-weight:600;text-decoration:none;padding:.8rem 1.4rem;border-radius:999px;border:2px solid transparent;cursor:pointer;font-size:1rem;line-height:1.3;transition:background .2s,color .2s}
+.btn-primary{background:var(--marian);color:#fff}.btn-primary:hover{background:var(--royal)}
+.btn-gold{background:var(--marigold);color:var(--ink)}.btn-gold:hover{background:#FFC53D}
+.btn-line{border-color:var(--marian);color:var(--marian);background:transparent}.btn-line:hover{background:var(--marian);color:#fff}
+.btn-light{border-color:rgba(255,255,255,.8);color:#fff;background:transparent}.btn-light:hover{background:#fff;color:var(--navy)}
+.row{display:flex;gap:.75rem;flex-wrap:wrap}
+
+/* ---------- Top strip ---------- */
+.strip{background:var(--navy);color:#CFDAF3;font-size:.88rem}
+.strip .wrap{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:.45rem 0;flex-wrap:wrap}
+.strip .contacts{display:flex;gap:1.4rem;flex-wrap:wrap}
+.strip a{color:#fff;text-decoration:none;display:inline-flex;align-items:center;gap:.4rem}
+.strip a:hover{color:var(--marigold)}
+.strip svg{width:15px;height:15px;color:var(--marigold)}
+.strip .admit-note{display:inline-flex;align-items:center;gap:.5rem;color:#fff;font-weight:600}
+.strip .admit-note::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--marigold);box-shadow:0 0 0 4px rgba(245,179,18,.25)}
+
+/* ---------- Header / navigation ---------- */
+header.site{position:sticky;top:0;z-index:60;background:#fff;border-bottom:1px solid var(--rule);transition:box-shadow .25s}
+header.site::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:3px;background:linear-gradient(90deg,var(--marian) 0 70%,var(--marigold) 70% 100%)}
+header.site.scrolled{box-shadow:0 10px 30px -18px rgba(16,35,88,.55)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:1.5rem;padding:.7rem 0;transition:padding .25s}
+header.site.scrolled .nav{padding:.4rem 0}
+.brand img{height:62px;width:auto;transition:height .25s}
+header.site.scrolled .brand img{height:50px}
+.menu{display:flex;align-items:center;gap:.25rem;list-style:none}
+.menu>li{position:relative}
+.menu>li>a:not(.btn),.menu summary{
+  display:block;padding:.6rem .85rem;color:var(--ink);text-decoration:none;font-weight:600;font-size:.98rem;cursor:pointer;border-radius:8px;list-style:none;
+  background-image:linear-gradient(var(--marigold),var(--marigold));background-repeat:no-repeat;background-position:50% calc(100% - 2px);background-size:0 3px;
+  transition:background-size .25s,color .2s}
+.menu summary::-webkit-details-marker{display:none}
+.menu summary::after{content:"";display:inline-block;width:.38em;height:.38em;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(45deg);margin-left:.5em;vertical-align:.22em;transition:transform .2s}
+.menu details[open] summary::after{transform:rotate(-135deg);vertical-align:-.05em}
+.menu>li>a:not(.btn):hover,.menu summary:hover,.menu details[open] summary{color:var(--marian);background-size:55% 3px}
+.menu .active{color:var(--marian)!important;background-size:55% 3px!important}
+.menu details ul{position:absolute;top:calc(100% + 12px);left:-.5rem;width:310px;background:#fff;border:1px solid var(--rule);border-radius:var(--r-md);padding:.5rem;list-style:none;box-shadow:0 26px 50px -24px rgba(16,35,88,.5);animation:drop .18s ease-out}
+.menu details ul::before{content:"";position:absolute;top:-7px;left:2rem;width:12px;height:12px;background:#fff;border-left:1px solid var(--rule);border-top:1px solid var(--rule);transform:rotate(45deg)}
+@keyframes drop{from{opacity:0;transform:translateY(-6px)}to{opacity:1;transform:none}}
+.menu details ul a{display:block;padding:.65rem .9rem;border-radius:10px;text-decoration:none;color:var(--ink);font-weight:600;border-left:3px solid transparent}
+.menu details ul a small{display:block;font-weight:400;font-size:.86rem;color:var(--muted)}
+.menu details ul a:hover{background:var(--wash);color:var(--marian);border-left-color:var(--marigold)}
+.menu .cta{margin-left:.6rem}
+.menu .cta .btn{padding:.65rem 1.3rem}
+.menu .close-li{display:none}
+.toggle{display:none;align-items:center;gap:.5rem;background:var(--wash);border:0;border-radius:999px;padding:.6rem 1rem;font:600 .95rem var(--sans);color:var(--marian);cursor:pointer}
+.toggle svg{width:20px;height:20px}
+.scrim{position:fixed;inset:0;background:rgba(16,35,88,.5);opacity:0;pointer-events:none;transition:opacity .3s;z-index:65}
+.scrim.show{opacity:1;pointer-events:auto}
+
+/* ---------- Home hero ---------- */
+.hero{position:relative;min-height:min(84vh,740px);display:flex;align-items:center;overflow:hidden;background:var(--navy);color:#fff}
+.slides img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transform:scale(1.04);transition:opacity 1.6s ease,transform 7s ease}
+.slides img.on{opacity:1;transform:scale(1)}
+.hero::after{content:"";position:absolute;inset:0;background:
+  linear-gradient(90deg,rgba(16,35,88,.94) 0%,rgba(16,35,88,.78) 42%,rgba(16,35,88,.2) 100%),
+  linear-gradient(0deg,rgba(16,35,88,.7) 0%,transparent 35%)}
+.hero .wrap{position:relative;z-index:1;padding:5rem 0}
+.since{display:inline-flex;align-items:center;gap:.55rem;padding:.4rem 1rem;border-radius:999px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);font-size:.95rem;color:#E6ECFA}
+.since::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--marigold)}
+.hero h1{color:#fff;font-size:clamp(2.5rem,5.8vw,4.6rem);line-height:1.06;max-width:15ch;margin:1.3rem 0 1.1rem;text-wrap:balance}
+.hero .sub{font-size:1.2rem;color:#D6E0F5;max-width:44ch}
+.hero .actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:2.2rem}
+.pips{position:absolute;left:50%;transform:translateX(-50%);bottom:1.8rem;z-index:1;display:flex;gap:.5rem}
+.pips button{width:10px;height:10px;border-radius:6px;border:0;background:rgba(255,255,255,.45);cursor:pointer;padding:0;transition:width .3s,background .3s}
+.pips button[aria-current="true"]{background:var(--marigold);width:30px}
+
+/* ---------- Sections ---------- */
+section{padding:5.5rem 0}
+.wash{background:var(--wash)}
+.split{display:grid;grid-template-columns:1.1fr 1fr;gap:4rem;align-items:center}
+.photo{position:relative}
+.photo img{width:100%;border-radius:var(--r-lg);box-shadow:var(--lift);aspect-ratio:4/3;object-fit:cover}
+.photo .tag{position:absolute;left:-1rem;bottom:-1rem;background:var(--marigold);color:var(--ink);font-family:var(--serif);font-size:1.15rem;padding:.75rem 1.2rem;border-radius:var(--r-md)}
+.facts{list-style:none;border-top:2px solid var(--marian);margin-top:2rem}
+.facts li{display:grid;grid-template-columns:8.5rem 1fr;gap:1rem;padding:.85rem 0;border-bottom:1px solid var(--rule)}
+.facts b{font-family:var(--serif);font-weight:400;color:var(--marian)}
+.stack>*+*{margin-top:1rem}
+.center{text-align:center;margin-top:2.5rem}
+.sec-head{display:flex;justify-content:space-between;align-items:end;gap:1rem;flex-wrap:wrap;margin-bottom:2.2rem}
+.sec-head h2{margin-bottom:0}
+
+.levels{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;margin-top:2.5rem;position:relative}
+.levels::before{content:"";position:absolute;left:13px;right:0;top:22px;height:3px;background:linear-gradient(90deg,var(--marigold),var(--royal))}
+.level{position:relative;padding-top:3.4rem}
+.level::before{content:"";position:absolute;top:10px;left:0;width:28px;height:28px;border-radius:50%;background:#fff;border:5px solid var(--marian)}
+.level:first-child::before{border-color:var(--marigold)}
+.level p{color:var(--muted)}
+
+.facilities{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;margin-top:2.5rem}
+.facility{padding:1.8rem 1.5rem;border:1px solid var(--rule);border-radius:var(--r-lg);background:#fff}
+.ico{width:52px;height:52px;border-radius:50%;background:var(--wash);display:grid;place-items:center;flex:none}
+.ico svg{width:26px;height:26px;color:var(--royal)}
+.facility .ico{margin-bottom:1rem}
+.facility p{color:var(--muted);font-size:.98rem}
+
+/* News: featured story + dated notice list */
+.news{display:grid;grid-template-columns:1.25fr 1fr;gap:2rem;align-items:stretch}
+.feature{position:relative;border-radius:var(--r-lg);overflow:hidden;min-height:420px;display:flex;align-items:flex-end;text-decoration:none;color:#fff;box-shadow:var(--lift)}
+.feature img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.feature:hover img{transform:scale(1.04)}
+.feature::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(16,35,88,.95) 0%,rgba(16,35,88,.2) 60%,transparent)}
+.feature .body{position:relative;z-index:1;padding:2rem}
+.feature time{color:#CFDAF3;font-size:.92rem}
+.feature h3{color:#fff;font-size:1.8rem;margin:.3rem 0 .8rem}
+.feature .pill{display:inline-block;background:var(--marigold);color:var(--ink);font-weight:600;font-size:.9rem;padding:.35rem .9rem;border-radius:999px}
+.notices{list-style:none;background:#fff;border:1px solid var(--rule);border-radius:var(--r-lg);padding:.6rem}
+.notices a{display:grid;grid-template-columns:64px 1fr;gap:1rem;align-items:center;padding:.85rem;border-radius:var(--r-md);text-decoration:none;color:var(--ink)}
+.notices li+li a{border-top:1px solid var(--rule);border-radius:0}
+.notices a:hover{background:var(--wash)}
+.datechip{width:64px;height:64px;border-radius:var(--r-md);background:var(--navy);color:#fff;display:grid;place-items:center;align-content:center;line-height:1}
+.datechip b{font-family:var(--serif);font-weight:400;font-size:1.5rem}
+.datechip span{font-size:.78rem;color:#CFDAF3;margin-top:.2rem}
+.datechip.gold{background:var(--marigold);color:var(--ink)}.datechip.gold span{color:#3B3012}
+.notices strong{display:block;font-weight:600;line-height:1.35}
+.notices small{color:var(--muted)}
+
+/* Parents' corner */
+.corner{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.corner a{display:flex;gap:1rem;align-items:flex-start;padding:1.5rem;background:#fff;border:1px solid var(--rule);border-radius:var(--r-lg);text-decoration:none;color:var(--ink);transition:border-color .2s,box-shadow .2s}
+.corner a:hover{border-color:var(--royal);box-shadow:var(--lift)}
+.corner strong{display:block;font-family:var(--serif);font-weight:400;font-size:1.2rem;color:var(--marian);margin-bottom:.2rem}
+.corner span span{color:var(--muted);font-size:.96rem}
+
+.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:1.4rem}
+.story{background:#fff;border:1px solid var(--rule);border-radius:var(--r-lg);overflow:hidden;display:flex;flex-direction:column;text-decoration:none;color:inherit;transition:transform .2s,box-shadow .2s}
+.story:hover{transform:translateY(-4px);box-shadow:var(--lift)}
+.story img{width:100%;aspect-ratio:4/3;object-fit:cover;background:var(--wash)}
+.story .body{padding:1.2rem 1.3rem 1.4rem;flex:1;display:flex;flex-direction:column}
+.story time{font-size:.88rem;color:var(--muted)}
+.story .more{margin-top:auto;padding-top:.6rem;font-weight:600;color:var(--royal)}
+.count{font-size:.88rem;color:var(--muted)}
+
+.mosaic{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:180px;gap:.7rem}
+.mosaic button:nth-child(1){grid-column:span 2;grid-row:span 2}
+.mosaic button:nth-child(6){grid-column:span 2}
+.thumb{border:0;padding:0;background:var(--wash);border-radius:var(--r-md);overflow:hidden;cursor:zoom-in;display:block;width:100%}
+.thumb img{width:100%;height:100%;object-fit:cover;transition:transform .35s}
+.thumb:hover img{transform:scale(1.05)}
+
+.vm{display:grid;grid-template-columns:1fr 1fr;gap:1.2rem}
+.vm>div{padding:2.2rem;background:#fff;border:1px solid var(--rule);border-radius:var(--r-lg);border-top:5px solid var(--marian)}
+.vm>div+div{border-top-color:var(--marigold)}
+.values{display:flex;flex-wrap:wrap;gap:.6rem;list-style:none;margin-top:1.5rem}
+.values li{background:#fff;border:1px solid var(--rule);border-radius:999px;padding:.5rem 1.1rem;font-weight:500;color:var(--marian)}
+
+.band{padding:1.8rem 2.2rem;background:var(--navy);color:#fff;border-radius:var(--r-lg);display:flex;gap:1.5rem;align-items:center;flex-wrap:wrap;justify-content:space-between}
+.band h3{color:#fff}.band p{color:#CFDAF3}
+
+.admit{background:var(--navy);color:#fff;overflow:hidden;position:relative}
+.admit::before{content:"";position:absolute;right:-120px;top:-120px;width:420px;height:420px;border-radius:50%;background:var(--marigold)}
+.admit .wrap{display:grid;grid-template-columns:1fr auto;gap:2rem;align-items:end;position:relative}
+.admit .text{padding:4.5rem 0}
+.admit h2{color:#fff;margin-bottom:.5rem}
+.admit p{color:#CFDAF3;margin-bottom:1.6rem}
+.admit img{max-height:360px;width:auto;position:relative}
+
+.pagehead{padding:3.6rem 0 3.4rem;color:#fff;background:
+  linear-gradient(90deg,rgba(16,35,88,.96) 0%,rgba(16,35,88,.82) 55%,rgba(16,35,88,.55) 100%),
+  url('https://stmaryshighschoolnspt.in/wp-content/uploads/2021/03/front-view1.jpg') center 40%/cover}
+.pagehead h1{color:#fff;font-size:clamp(2.1rem,4.5vw,3.3rem)}
+.pagehead p{color:#CFDAF3;margin-top:.6rem;font-size:1.1rem}
+.crumbs{font-size:.92rem;color:#AFC0E6;margin-bottom:.8rem}
+.crumbs a{color:#fff;text-decoration:none}.crumbs a:hover{text-decoration:underline}
+
+.filters{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.8rem}
+.filters button{font:600 .95rem var(--sans);padding:.55rem 1.05rem;border-radius:999px;border:1px solid var(--rule);background:#fff;color:var(--ink);cursor:pointer}
+.filters button[aria-pressed="true"]{background:var(--marian);border-color:var(--marian);color:#fff}
+.masonry{columns:4 220px;column-gap:.8rem}
+.masonry .thumb{margin-bottom:.8rem;break-inside:avoid}
+.masonry .thumb img{height:auto}
+.quote{font-family:var(--serif);font-size:1.5rem;color:var(--marian);border-left:4px solid var(--marigold);padding:.3rem 0 .3rem 1.2rem;margin:1rem 0 2rem;max-width:40ch}
+.cover{width:100%;max-height:420px;object-fit:cover;border-radius:var(--r-lg);margin-bottom:2.5rem}
+.pager{display:flex;justify-content:space-between;gap:1rem;margin-top:3rem;padding-top:1.5rem;border-top:1px solid var(--rule);flex-wrap:wrap}
+
+.docs{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1rem;list-style:none}
+.docs a{display:flex;align-items:center;gap:1rem;padding:1.2rem 1.3rem;background:#fff;border:1px solid var(--rule);border-radius:var(--r-md);text-decoration:none;color:var(--ink);font-weight:600;height:100%}
+.docs a:hover{border-color:var(--royal);color:var(--marian)}
+.docs small{display:block;font-weight:400;color:var(--muted)}
+.viewer{border:1px solid var(--rule);border-radius:var(--r-lg);overflow:hidden;background:#fff;height:80vh;min-height:520px}
+.viewer iframe{width:100%;height:100%;border:0}
+.toolbar{display:flex;gap:.75rem;flex-wrap:wrap;justify-content:space-between;align-items:center;margin-bottom:1rem}
+
+.form{background:#fff;border:1px solid var(--rule);border-radius:var(--r-lg);padding:2rem;display:grid;grid-template-columns:1fr 1fr;gap:1rem 1.2rem;box-shadow:var(--lift)}
+.form .full{grid-column:1/-1}
+.form label{display:block;font-weight:600;font-size:.95rem;margin-bottom:.3rem}
+.form input,.form select,.form textarea{width:100%;font:inherit;padding:.75rem .9rem;border:1px solid #B5C5E3;border-radius:var(--r-sm);background:#fff;color:var(--ink)}
+.form input:focus,.form select:focus,.form textarea:focus{outline:2px solid var(--royal);border-color:var(--royal)}
+.form .err{color:#B42318;font-size:.88rem;min-height:1.2em}
+.form .ok{grid-column:1/-1;background:#E8F6EC;color:#1E5B33;padding:.8rem 1rem;border-radius:var(--r-sm);display:none}
+.steps{list-style:none;counter-reset:s;display:grid;gap:1.2rem}
+.steps li{counter-increment:s;display:grid;grid-template-columns:2.8rem 1fr;gap:1rem;align-items:start}
+.steps li::before{content:counter(s);width:2.6rem;height:2.6rem;border-radius:50%;background:var(--marian);color:#fff;display:grid;place-items:center;font-family:var(--serif);font-size:1.1rem}
+.contact{display:grid;grid-template-columns:1fr 1.3fr;gap:3rem}
+.contact dt{font-weight:600;color:var(--marian);margin-top:1.1rem}
+.contact dd a{text-decoration:none}
+.map{border-radius:var(--r-lg);overflow:hidden;border:1px solid var(--rule);min-height:380px}
+.map iframe{width:100%;height:100%;min-height:380px;border:0}
+.msg-img{max-width:440px;width:100%;border-radius:var(--r-lg);box-shadow:var(--lift);cursor:zoom-in}
+
+.lb{position:fixed;inset:0;background:rgba(8,14,34,.95);z-index:300;display:none;align-items:center;justify-content:center;flex-direction:column}
+.lb.open{display:flex}
+.lb img{max-width:92vw;max-height:80vh;border-radius:6px;box-shadow:0 20px 50px rgba(0,0,0,.6)}
+.lb button{position:absolute;background:rgba(255,255,255,.12);color:#fff;border:0;width:52px;height:52px;border-radius:50%;font-size:1.6rem;cursor:pointer;display:grid;place-items:center}
+.lb button:hover{background:rgba(255,255,255,.25)}
+.lb .x{top:1rem;right:1rem}.lb .prev{left:1rem;top:50%}.lb .next{right:1rem;top:50%}
+.lb .cap{color:#CFDAF3;margin-top:1rem;font-size:.95rem}
+
+.fab{position:fixed;right:1.1rem;bottom:1.1rem;z-index:55;display:flex;flex-direction:column;gap:.6rem}
+.fab a,.fab button{width:54px;height:54px;border-radius:50%;display:grid;place-items:center;box-shadow:0 10px 24px -8px rgba(0,0,0,.45);border:0;cursor:pointer}
+.fab .wa{background:#25D366;color:#fff}.fab .call{background:var(--marian);color:#fff}
+.fab .top{background:#fff;color:var(--marian);opacity:0;pointer-events:none;transition:opacity .2s}
+.fab .top.show{opacity:1;pointer-events:auto}
+.fab svg{width:26px;height:26px}
+
+footer{background:var(--navy);color:#C3D0EC;padding:3.5rem 0 1.5rem;font-size:.97rem}
+footer .cols{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:2.5rem}
+footer .logo{background:#fff;display:inline-block;padding:.6rem .9rem;border-radius:var(--r-md);margin-bottom:1rem}
+footer .logo img{height:52px;width:auto}
+footer h3{color:#fff;font-size:1.15rem}
+footer ul{list-style:none}footer li{margin:.35rem 0}
+footer a{color:#fff;text-decoration:none}footer a:hover{text-decoration:underline}
+footer .base{border-top:1px solid rgba(255,255,255,.18);margin-top:2.5rem;padding-top:1.2rem;font-size:.88rem}
+
+@media (max-width:1100px){
+  .menu>li>a:not(.btn),.menu summary{padding:.6rem .6rem;font-size:.95rem}
+}
+@media (max-width:1060px){
+  .split,.contact,.news{grid-template-columns:1fr}
+  .facilities,.cards{grid-template-columns:repeat(2,1fr)}
+  .corner{grid-template-columns:1fr 1fr}
+  footer .cols{grid-template-columns:1fr 1fr}
+}
+/* Mobile: slide-in drawer */
+@media (max-width:980px){
+  .toggle{display:inline-flex}
+  .menu{position:fixed;top:0;right:0;height:100vh;height:100dvh;width:min(350px,88vw);background:#fff;flex-direction:column;align-items:stretch;gap:.15rem;
+    padding:1rem 1.2rem 2rem;transform:translateX(100%);transition:transform .3s ease;box-shadow:-24px 0 50px -20px rgba(16,35,88,.5);overflow-y:auto;z-index:70;visibility:hidden}
+  .menu.open{transform:none;visibility:visible}
+  .menu .close-li{display:flex;justify-content:space-between;align-items:center;padding:.3rem 0 1rem;margin-bottom:.5rem;border-bottom:1px solid var(--rule)}
+  .menu .close-li img{height:42px}
+  .menu .close{background:var(--wash);border:0;width:42px;height:42px;border-radius:50%;font-size:1.5rem;color:var(--marian);cursor:pointer}
+  .menu>li>a:not(.btn),.menu summary{padding:.85rem .8rem;font-size:1.05rem;background-image:none}
+  .menu .active{background:var(--wash)!important;border-radius:8px}
+  .menu details ul{position:static;width:auto;box-shadow:none;border:0;padding:0 0 .4rem .6rem;animation:none}
+  .menu details ul::before{display:none}
+  .menu .cta{margin:1rem 0 0}.menu .cta .btn{display:block;text-align:center}
+  .levels{grid-template-columns:1fr 1fr;row-gap:2rem}.levels::before{display:none}
+}
+@media (max-width:640px){
+  .strip .hide-sm{display:none}
+  .hero{min-height:auto}
+  .hero::after{background:linear-gradient(0deg,rgba(16,35,88,.97) 10%,rgba(16,35,88,.72) 100%)}
+  .hero .wrap{padding:4rem 0 5rem}
+  .brand img,header.site.scrolled .brand img{height:46px}
+  .vm,.form{grid-template-columns:1fr}
+  .facilities,.cards,.corner{grid-template-columns:1fr}
+  .mosaic{grid-template-columns:1fr 1fr;grid-auto-rows:130px}
+  .feature{min-height:320px}
+  .facts li{grid-template-columns:1fr;gap:.1rem}
+  .admit .wrap{grid-template-columns:1fr}.admit .text{padding:3.5rem 0 0}.admit img{max-height:240px;justify-self:center}
+  footer .cols{grid-template-columns:1fr}
+  section{padding:3.8rem 0}
+  .lb .prev,.lb .next{top:auto;bottom:1rem}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#app">Skip to content</a>
+
+<div class="strip"><div class="wrap">
+  <span class="admit-note">Admissions open, Nursery to Class 10</span>
+  <span class="contacts">
+    <a href="tel:+918008838483"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>+91 80088 38483</a>
+    <a class="hide-sm" href="tel:+919951819251"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>+91 99518 19251</a>
+    <a class="hide-sm" href="mailto:contact@stmaryshighschoolnspt.in"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>contact@stmaryshighschoolnspt.in</a>
+  </span>
+</div></div>
+
+<header class="site" id="hdr">
+  <div class="wrap nav">
+    <a class="brand" href="#/">
+      <picture>
+        <source media="(max-width:640px)" srcset="https://stmaryshighschoolnspt.in/wp-content/uploads/2021/03/stmaryshighschoolnarsampet-logo-mobile-1.png">
+        <img src="https://stmaryshighschoolnspt.in/wp-content/uploads/2021/03/st-marys-high-school-narsampet-logo-3.png" alt="St. Mary's High School, Narsampet, home">
+      </picture>
+    </a>
+    <button class="toggle" aria-expanded="false" aria-controls="menu">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h10"/></svg>Menu
+    </button>
+    <ul class="menu" id="menu">
+      <li class="close-li"><img src="https://stmaryshighschoolnspt.in/wp-content/uploads/2021/03/stmaryshighschoolnarsampet-logo-mobile-1.png" alt=""><button class="close" aria-label="Close menu">×</button></li>
+      <li><a href="#/" data-r="">Home</a></li>
+      <li><details><summary data-r="about vision principal facilities">About us</summary><ul>
+        <li><a href="#/about">Our school<small>History, management and classes</small></a></li>
+        <li><a href="#/vision">Vision and mission<small>What we stand for</small></a></li>
+        <li><a href="#/principal">Principal's message<small>A word to parents and students</small></a></li>
+        <li><a href="#/facilities">Facilities<small>Classrooms, labs, library and more</small></a></li>
+      </ul></details></li>
+      <li><a href="#/events" data-r="events">Events</a></li>
+      <li><a href="#/gallery" data-r="gallery">Gallery</a></li>
+      <li><details><summary data-r="disclosure doc">Disclosure</summary><ul>
+        <li><a href="#/doc/pass">Pass list<small>Results of the last 3 years</small></a></li>
+        <li><a href="#/doc/fee">Fee structure<small>2026–27, by class</small></a></li>
+        <li><a href="#/doc/calendar">Academic calendar<small>2026–27 term dates and holidays</small></a></li>
+        <li><a href="#/doc/smc">Management committee<small>Committee members</small></a></li>
+        <li><a href="#/doc/pta">Parent Teacher Association<small>PTA members</small></a></li>
+        <li><a href="#/doc/affiliation">General affiliation<small>Extension of affiliation</small></a></li>
+      </ul></details></li>
+      <li><a href="#/contact" data-r="contact">Contact</a></li>
+      <li class="cta"><a class="btn btn-gold" href="#/admissions" data-r="admissions">Apply now</a></li>
+    </ul>
+  </div>
+</header>
+<div class="scrim" id="scrim"></div>
+
+<main id="app" tabindex="-1"></main>
+
+<footer>
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <span class="logo"><img src="https://stmaryshighschoolnspt.in/wp-content/uploads/2021/03/st-marys-high-school-narsampet-logo-3.png" alt="St. Mary's High School, Narsampet"></span>
+        <p>A branch of St. Mary's (Telangana) Educational Development Society, Maheshwaram, managed by the Sisters of St. Anne, Bangalore. Rooted in knowledge.</p>
+      </div>
+      <div><h3>School</h3><ul>
+        <li><a href="#/about">Our school</a></li><li><a href="#/vision">Vision and mission</a></li>
+        <li><a href="#/principal">Principal's message</a></li><li><a href="#/facilities">Facilities</a></li>
+      </ul></div>
+      <div><h3>Parents</h3><ul>
+        <li><a href="#/admissions">Admissions</a></li><li><a href="#/doc/fee">Fee structure</a></li>
+        <li><a href="#/doc/calendar">Academic calendar</a></li><li><a href="#/gallery">Photo gallery</a></li>
+        <li><a href="#/disclosure">Mandatory disclosure</a></li>
+      </ul></div>
+      <div><h3>Office</h3><ul>
+        <li>Maheshwaram, Narsampet<br>Warangal, Telangana 506132</li>
+        <li><a href="tel:+918008838483">+91 80088 38483</a></li>
+        <li><a href="tel:+919951819251">+91 99518 19251</a></li>
+        <li><a href="#/contact">Send us a message</a></li>
+      </ul></div>
+    </div>
+    <p class="base">© 2026 St. Mary's High School, Narsampet. All rights reserved.</p>
+  </div>
+</footer>
+
+<div class="fab">
+  <button class="top" aria-label="Back to top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M6 15l6-6 6 6"/></svg></button>
+  <a class="wa" href="https://wa.me/919951819251?text=Hello%2C%20I%20would%20like%20to%20know%20about%20admissions%20at%20St.%20Mary%27s%20High%20School%2C%20Narsampet." target="_blank" rel="noopener" aria-label="Chat with the school on WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.1.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .1-1.2c0-.1-.2-.2-.4-.3z"/></svg></a>
+  <a class="call" href="tel:+918008838483" aria-label="Call the school office"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg></a>
+</div>
+
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Photo viewer">
+  <img alt="">
+  <p class="cap"></p>
+  <button class="x" aria-label="Close">×</button>
+  <button class="prev" aria-label="Previous photo">‹</button>
+  <button class="next" aria-label="Next photo">›</button>
+</div>
+
+<script>
+/* ============ DATA ============ */
+const U = 'https://stmaryshighschoolnspt.in/wp-content/uploads/';
+const W = U + '2025/12/WhatsApp-Image-2025-12-12-at-';
+const w = list => list.map(s => W + s + '.jpg');
+
+const EVENTS = [
+  { id:'sports-closing', title:'Annual Sports Meet 2025–26: closing day', date:'2025-11-29', when:'29 November 2025', d:'29', m:'Nov',
+    heading:'Just play, have fun, enjoy the game', quote:'',
+    cover:U+'2025/11/WhatsApp-Image-2025-12-12-at-21.41.08_27a38179-1024x340.jpg',
+    photos:w(['21.18.45_1e75c25c-1-1024x341','15.32.08_91ea34a8-1024x576','15.32.09_1895a953-1024x576','15.32.09_3473e109-1024x576','15.32.10_18b348f9-1024x576','15.32.10_968ab703-1024x576','15.32.10_e45c5a1d-1024x576','15.32.11_14208dc7-1024x576','15.32.11_e0849804-1024x576','15.32.12_3ea35813-1024x576','15.32.12_ac465e9a-1024x576','15.32.12_b4b3dcc4-1024x576','16.31.52_1a010046-1024x682','16.31.52_6e1f7125-1024x682','15.32.12_f051b857-1024x576','15.32.12_fad711c4-1024x576','15.32.13_3afef88b-1024x576','15.32.13_6fe1ca5b-1024x576','15.32.14_6babdd4e-1024x576','15.32.14_556b9ac6-1024x576','15.32.15_6f7f0d1c-1024x576','15.32.15_87ea8e35-1024x576','15.32.15_a9b8bf3c-1024x576','15.32.16_4584f705-1024x576','15.32.16_54787e5f-1024x576','15.32.17_9c428e03','15.32.17_a2ecd795','15.32.18_617315a2','15.32.18_ed41fa87','15.32.19_39fc8b39','15.32.19_083e77e2','15.32.19_b4a55a59','15.42.45_05415cc0-1024x682','15.41.47_3f323d37-1024x682']) },
+  { id:'sports-prizes', title:'Annual Sports Meet 2025–26: competitions and prizes', date:'2025-11-19', when:'19 November 2025', d:'19', m:'Nov',
+    heading:'Sports competitions and prizes', quote:'The true champions believe in the impossible.',
+    cover:U+'2025/11/WhatsApp-Image-2025-12-12-at-21.27.21_7c53be4b.jpg',
+    photos:w(['15.29.55_26d8ceb3-1024x768','15.29.56_23aa41c1-1024x768','15.29.56_119ccac1-1024x768','15.29.56_b4f8aef7-1024x768','15.29.56_d730658e-1024x768','15.29.57_badcac4a-1024x576','15.29.57_d1a6f3cf-1024x768','15.29.59_10eb13c8-1024x768','15.30.00_1c4e0af2-1024x576','15.30.00_b48ae732-1024x576','15.30.01_03e912de-1024x686','15.30.01_4e1a4bb7-1024x576','15.30.01_c1c68587-768x1024','15.30.02_393b423a-1024x576','15.30.02_a2f1ba26-1024x574','15.30.03_7efebb31-1024x574','15.30.03_14a49e6e-1024x574','15.30.03_d43c3d65-1024x576','15.30.04_9b3bcf62-1024x574','15.30.04_93ea9a08-1024x576','15.30.05_7bccd67f-1024x576','15.30.05_49a85776-1024x576','15.30.14_68ce5864-1024x576','15.30.17_0b215430-1024x574','15.30.19_c903f337-1024x574','15.30.24_334cd1f0-1024x574','15.30.36_6d2acd83-1024x576','15.30.40_3f8d5790-1024x574','15.30.42_7b3b91e7-1024x574','15.30.45_b228b7aa-1024x574','15.30.48_fef0071a-1024x576','15.30.57_51a506a6-1024x576','15.31.10_e6d60566-1024x768','15.31.11_a6c298fe-1024x574','15.31.13_0c357a3d-1024x768','15.31.16_83229fa6-1024x732','15.31.19_c2f3141d-1024x652','15.31.48_2913a7ad-1024x576','15.31.51_e3be93d7-1024x458','15.31.54_f11ede4e-1024x576','15.31.55_6cfa92e4-1024x458','15.31.55_961735ff-1024x458','15.31.56_7bf50141-1024x576','15.31.56_8a04320a-1024x576','15.31.56_f19151db-1024x576','15.31.57_059baad3-1024x768','15.31.57_b45d73e6-1024x768','15.31.58_1606e70b-1024x768','15.31.58_fd15f85c-1024x768','15.31.59_450878d5-768x1024','15.31.59_d113a59a-1024x768','15.32.00_85fc4c14-1024x768','15.32.00_73887244-1024x768','15.32.01_64642436-1024x501','15.32.02_77958724-1024x458','15.32.02_d3e52f3b-1024x458','15.32.03_673162c6-1024x458','15.32.03_f25c7d58-1024x458','15.32.04_670a1015-1024x930','15.32.04_c5a2f282-1024x458','15.32.05_7ec30f0c-1024x768','15.32.05_14194533-1024x542','15.32.06_8b9c97b8-1024x768','15.32.07_0fe45087-1024x768']) },
+  { id:'sports-inauguration', title:'Annual Sports Meet 2025–26: inauguration', date:'2025-11-17', when:'17 November 2025', d:'17', m:'Nov',
+    heading:'Inauguration', quote:'Champions keep playing until they get it right.',
+    cover:U+'2025/11/WhatsApp-Image-2025-12-12-at-21.41.07_bc614beb-1024x532.jpg',
+    photos:['1-1024x576','2-1024x768','3-1024x576','4-1024x768','5-1024x768','6-1024x576'].map(s=>U+'2025/12/'+s+'.jpg').concat(w(['15.29.28_ac057f8f-1024x768','15.29.30_9e8ed446-1024x768','15.29.33_0b1b7529-1024x576','15.29.36_e824dafd-1024x576','15.29.39_5cb42bba-1024x576','15.29.42_e91522a9-1024x576','15.29.44_ec17fb12-1024x576','15.29.47_64f062d6-1024x576','15.29.50_2a02f9f5-1024x576','15.29.50_fbca73de-1024x576','15.29.51_5dbbb560-1024x576','15.29.51_777caf19-1024x576','15.29.51_d85eeb5b-1024x576','15.29.52_6c7d269a-1024x576','15.29.52_679a39d4-1024x576','15.29.53_56d92a5c-1024x576','15.29.53_506948ac-1024x576','15.29.53_efd632f3-1024x576','15.29.54_8e355f34-1024x576','15.29.54_df64009a-1024x768','15.29.55_59b01ac0-1024x768','15.29.55_537eb8f6-1024x574'])) },
+  { id:'ncc-camp', title:'NCC camp', date:'2025-11-16', when:'16 November 2025', d:'16', m:'Nov',
+    heading:'Unity and discipline', quote:'',
+    cover:W+'13.42.44_0f5982ff-1024x768.jpg',
+    photos:w(['13.42.44_0f5982ff-1024x768','13.34.01_6d5b7166-804x1024','13.34.18_08a0dc32-577x1024','13.34.20_f08fd103-577x1024','13.34.29_23327edf-1024x577','13.34.30_6da14257-1024x577','13.34.30_df823211-1024x577','13.34.35_f1608caf-1024x577','13.34.56_f27f0ad7-1024x768','13.42.44_00f1d9f8-1024x577','13.42.44_9714ed10-1024x577','13.42.45_02e632b6-1024x768','13.42.45_13040497-1024x577','13.42.45_c1c39514-577x1024','13.42.47_817c9e49-1024x461','13.42.47_fe0b02e0','13.42.48_1624ec63-577x1024','13.42.48_aa270b64-1024x768']) }
+];
+const SHORT = {'sports-closing':'Sports Meet: closing','sports-prizes':'Sports Meet: prizes','sports-inauguration':'Sports Meet: inauguration','ncc-camp':'NCC camp'};
+
+const DOCS = [
+  {id:'pass', name:'Pass list, last 3 years', note:'Board exam results', url:U+'2026/08/3-YEARS-PAAS-LIST.pdf'},
+  {id:'fee', name:'Fee structure 2026–27', note:'Fees by class', url:U+'2026/08/fee-structure-2026-27.pdf'},
+  {id:'calendar', name:'Academic calendar 2026–27', note:'Term dates, exams and holidays', url:U+'2026/08/ACADEMIC-CALENDER-2026-27.pdf'},
+  {id:'smc', name:'School management committee', note:'Members of the committee', url:U+'2026/08/SCHOOL-MANAGEMENT-COMMITTEE.pdf'},
+  {id:'pta', name:'Parent Teacher Association', note:'PTA members', url:U+'2026/08/PAERENT-TEACHER-ASSOCIATION.pdf'},
+  {id:'affiliation', name:'Extension of general affiliation', note:'Affiliation certificate', url:U+'2026/08/Extension-of-General-Affiliation.pdf'}
+];
+
+const IMG = {
+  front:U+'2021/03/front-view1.jpg', campus:U+'2021/03/pichome-1.jpg', campus2:U+'2021/03/4.jpg',
+  girl:U+'2021/03/girl-st-mary-1.png', principal:U+'2025/01/Light-Brown-Friend-Message-Instagram-Story-1-2-576x1024.png'
+};
+/* Photos that rotate in the home banner. Add, remove or reorder image links here. */
+const HERO = [IMG.front, EVENTS[2].photos[0], IMG.campus, EVENTS[3].photos[0], EVENTS[1].photos[0]];
+
+const ic = p => `<span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">${p}</svg></span>`;
+const FAC = [
+  ['Airy classrooms','Well-ventilated rooms with plenty of natural light.','<rect x="3" y="4" width="18" height="13" rx="1"/><path d="M8 21h8M12 17v4M7 9h6M7 12h4"/>'],
+  ['Laboratories','Well-equipped labs where children learn science by doing.','<path d="M9 3h6M10 3v6l-5 9a2 2 0 0 0 1.8 3h10.4A2 2 0 0 0 19 18l-5-9V3"/><path d="M7.5 15h9"/>'],
+  ['Library','A well-stocked library to build the reading habit early.','<path d="M4 19V5a2 2 0 0 1 2-2h5v18H6a2 2 0 0 1-2-2zM13 3h5a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-5z"/>'],
+  ['School transport','Buses that bring children to school safely and on time.','<rect x="3" y="5" width="18" height="11" rx="2"/><path d="M3 11h18M7 16v3M17 16v3"/>'],
+  ['Playground','Open grounds for games, sports meets and NCC drill.','<circle cx="12" cy="12" r="9"/><path d="M12 3c3 3 3 15 0 18M3 12h18"/>'],
+  ['Courtyards','Shaded open spaces for assemblies and breaks.','<path d="M3 21V9l9-6 9 6v12M9 21v-6h6v6"/>'],
+  ['Indoor games','Chess, carrom and table games for rainy days.','<rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M3 15h18M9 3v18M15 3v18"/>'],
+  ['NCC','Discipline, service and leadership through cadet training.','<path d="M12 3l2.5 5 5.5.8-4 3.9.9 5.5L12 15.6 7.1 18.2l.9-5.5-4-3.9 5.5-.8z"/>']
+];
+const LEVELS = [
+  ['Pre-school','Nursery, Jr. KG and Sr. KG. Learning through play, songs and stories.'],
+  ['Junior school','Classes 1 to 4. Strong basics in reading, writing and numbers.'],
+  ['Middle school','Classes 5 to 8. Science labs, library projects and sport.'],
+  ['Senior school','Classes 9 and 10. Focused preparation for board exams.']
+];
+const CORNER = [
+  ['#/admissions','Admissions','How to join and send an enquiry','<path d="M12 5v14M5 12h14"/>'],
+  ['#/doc/fee','Fee structure','Fees for 2026–27, class by class','<rect x="3" y="6" width="18" height="12" rx="2"/><circle cx="12" cy="12" r="2.5"/>'],
+  ['#/doc/calendar','Academic calendar','Term dates, exams and holidays','<rect x="3" y="5" width="18" height="16" rx="1"/><path d="M3 10h18M8 3v4M16 3v4"/>'],
+  ['#/doc/pass','Results','Pass list for the last three years','<path d="M12 3l2.5 5 5.5.8-4 3.9.9 5.5L12 15.6 7.1 18.2l.9-5.5-4-3.9 5.5-.8z"/>'],
+  ['#/gallery','Photo gallery','Sports meet, NCC camp and campus life','<rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M21 16l-5-5-9 9"/>'],
+  ['#/disclosure','Mandatory disclosure','Committee, PTA and affiliation documents','<path d="M14 3H6a1 1 0 0 0-1 1v16a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V8z"/><path d="M14 3v5h5M9 13h6M9 17h6"/>']
+];
+const DOC_ICON = ic('<path d="M14 3H6a1 1 0 0 0-1 1v16a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V8z"/><path d="M14 3v5h5M9 13h6M9 17h6"/>');
+
+/* ============ HELPERS ============ */
+const app = document.getElementById('app');
+let SETS = {}, slideTimer = null;
+const thumbs = (key, list, from=0, to=list.length) => list.slice(from,to).map((src,i)=>
+  `<button class="thumb" data-set="${key}" data-i="${i+from}" aria-label="Open photo ${i+from+1} of ${list.length}"><img src="${src}" alt="" loading="lazy"></button>`).join('');
+const head = (title, sub, crumbs=[]) => `
+  <div class="pagehead"><div class="wrap">
+    <p class="crumbs"><a href="#/">Home</a>${crumbs.map(c=>` / ${c[1]?`<a href="${c[1]}">${c[0]}</a>`:c[0]}`).join('')} / ${title}</p>
+    <h1>${title}</h1>${sub?`<p>${sub}</p>`:''}
+  </div></div>`;
+const storyCard = e => `
+  <a class="story" href="#/events/${e.id}">
+    <img src="${e.cover}" alt="" loading="lazy">
+    <div class="body"><time datetime="${e.date}">${e.when}</time><h3>${e.title}</h3>
+    <span class="count">${e.photos.length} photos</span><span class="more">View photos</span></div>
+  </a>`;
+const facility = f => `<div class="facility">${ic(f[2])}<h3>${f[0]}</h3><p>${f[1]}</p></div>`;
+const admitBand = () => `
+  <div class="admit"><div class="wrap">
+    <div class="text">
+      <h2>Your child deserves a chance to achieve</h2>
+      <p>Admissions are open from Nursery to Class 10. Send an enquiry or call the school office.</p>
+      <div class="row"><a class="btn btn-gold" href="#/admissions">Send an admission enquiry</a>
+      <a class="btn btn-light" href="tel:+919951819251">Call 99518 19251</a></div>
+    </div>
+    <img src="${IMG.girl}" alt="">
+  </div></div>`;
+
+/* ============ PAGES ============ */
+const PAGES = {
+home(){
+  const all = EVENTS.flatMap(e=>e.photos);
+  const pick = [0,40,70,100,130,20,90,115].map(i=>all[i]);
+  SETS.homepick = pick;
+  const f = EVENTS[0];
+  return `
+  <div class="hero">
+    <div class="slides" aria-hidden="true">${HERO.map((s,i)=>`<img src="${s}" alt="" class="${i===0?'on':''}">`).join('')}</div>
+    <div class="wrap">
+      <span class="since">Since 1995 in Narsampet</span>
+      <h1>Your child's second home, shaping minds and touching lives.</h1>
+      <p class="sub">Educating the mind and nurturing the future, from Nursery to Class 10.</p>
+      <div class="actions"><a class="btn btn-gold" href="#/admissions">Apply for admission</a>
+      <a class="btn btn-light" href="#/about">About the school</a></div>
+    </div>
+    <div class="pips" role="group" aria-label="Choose banner photo">${HERO.map((_,i)=>`<button aria-label="Photo ${i+1}" aria-current="${i===0}"></button>`).join('')}</div>
+  </div>
+
+  <section><div class="wrap split">
+    <div class="stack">
+      <h2>Three decades of learning in Narsampet</h2>
+      <p class="lede">A branch of St. Mary's (Telangana) Educational Development Society, Maheshwaram, managed by the Sisters of St. Anne, Bangalore.</p>
+      <p>For nearly 30 years the school has sent out batch after batch of students with strong results. We care for the whole child: studies, arts, sport and character.</p>
+      <a class="btn btn-line" href="#/about">Read our story</a>
+    </div>
+    <div class="photo"><img src="${IMG.front}" alt="Front view of St. Mary's High School, Narsampet" loading="lazy"><span class="tag">Rooted in knowledge</span></div>
+  </div></section>
+
+  <section class="wash"><div class="wrap">
+    <h2>From first steps to board exams</h2>
+    <p class="lede">One campus for every stage of your child's schooling.</p>
+    <div class="levels">${LEVELS.map(l=>`<div class="level"><h3>${l[0]}</h3><p>${l[1]}</p></div>`).join('')}</div>
+  </div></section>
+
+  <section><div class="wrap">
+    <div class="sec-head"><h2>News and updates</h2><a class="btn btn-line" href="#/events">All events</a></div>
+    <div class="news">
+      <a class="feature" href="#/events/${f.id}">
+        <img src="${f.photos[1]}" alt="" loading="lazy">
+        <div class="body"><time datetime="${f.date}">${f.when}</time><h3>${f.title}</h3><span class="pill">See ${f.photos.length} photos</span></div>
+      </a>
+      <ul class="notices">
+        <li><a href="#/doc/calendar"><span class="datechip gold"><b>26</b><span>–27</span></span><span><strong>Academic calendar 2026–27 is out</strong><small>Term dates, exams and holidays</small></span></a></li>
+        ${EVENTS.slice(1).map(e=>`<li><a href="#/events/${e.id}"><span class="datechip"><b>${e.d}</b><span>${e.m} 2025</span></span><span><strong>${e.title}</strong><small>${e.photos.length} photos</small></span></a></li>`).join('')}
+      </ul>
+    </div>
+  </div></section>
+
+  <section class="wash"><div class="wrap">
+    <h2>Facilities on campus</h2>
+    <div class="facilities">${FAC.slice(0,4).map(facility).join('')}</div>
+    <p class="center"><a class="btn btn-line" href="#/facilities">See all facilities</a></p>
+  </div></section>
+
+  <section><div class="wrap">
+    <div class="sec-head"><h2>Life at St. Mary's</h2><a class="btn btn-line" href="#/gallery">Open the full gallery</a></div>
+    <div class="mosaic">${thumbs('homepick', pick)}</div>
+  </div></section>
+
+  <section class="wash"><div class="wrap">
+    <h2>For parents</h2>
+    <p class="lede" style="margin-bottom:2.2rem">Everything you need, one tap away.</p>
+    <div class="corner">${CORNER.map(c=>`<a href="${c[0]}">${ic(c[3])}<span><strong>${c[1]}</strong><span>${c[2]}</span></span></a>`).join('')}</div>
+  </div></section>
+  ${admitBand()}`;
+},
+
+about(){ return head('Our school','Rooted in knowledge since 1995.',[['About us']]) + `
+  <section><div class="wrap split">
+    <div class="stack">
+      <h2>Who we are</h2>
+      <p>St. Mary's High School, Narsampet, is a branch of St. Mary's (Telangana) Educational Development Society, Maheshwaram. Since 1995 it has given families in Narsampet and Warangal district a school their children can grow up in.</p>
+      <p>We are a recognised co-educational Catholic Christian minority institution, open to children of every faith and background. Our aim is all-round development in academics, arts and sport.</p>
+      <ul class="facts">
+        <li><b>Founded</b><span>1995</span></li>
+        <li><b>Managed by</b><span>Sisters of St. Anne, Bangalore</span></li>
+        <li><b>Society</b><span>St. Mary's (Telangana) Educational Development Society</span></li>
+        <li><b>Classes</b><span>Nursery to Class 10</span></li>
+        <li><b>Motto</b><span>Rooted in knowledge</span></li>
+      </ul>
+    </div>
+    <div class="photo"><img src="${IMG.front}" alt="Front view of the school building" loading="lazy"></div>
+  </div></section>
+  <section class="wash"><div class="wrap split">
+    <div class="photo"><img src="${IMG.campus2}" alt="St. Mary's High School campus" loading="lazy"></div>
+    <div class="stack">
+      <h2>The Sisters of St. Anne</h2>
+      <p>The school is run by the Congregation of the Sisters of St. Anne, Bangalore. The congregation was founded in 1857 at the Good Shepherd Convent in Bangalore. It owes its beginning to Msgr. Stephen Louis Charbonnaux of the Paris Foreign Missions, first Vicar Apostolic of the Mysore Mission.</p>
+      <p>Their tradition of service to children and families shapes daily life at St. Mary's.</p>
+    </div>
+  </div></section>
+  <section><div class="wrap">
+    <h2>Classes we offer</h2>
+    <div class="levels">${LEVELS.map(l=>`<div class="level"><h3>${l[0]}</h3><p>${l[1]}</p></div>`).join('')}</div>
+    <div class="band" style="margin-top:3.5rem"><div><h3>Read more about us</h3><p>Our vision, our values and a message from the Principal.</p></div>
+    <div class="row"><a class="btn btn-gold" href="#/vision">Vision and mission</a><a class="btn btn-light" href="#/principal">Principal's message</a></div></div>
+  </div></section>`;
+},
+
+vision(){ return head('Vision and mission','What we hope every child leaves with.',[['About us','#/about']]) + `
+  <section><div class="wrap">
+    <div class="vm">
+      <div><h3>Our vision</h3><p>To give quality education that builds high academic standards and a mind that thinks of the community. We want to find each child's natural talents and help them grow to the full, so our students become caring citizens of the world who act responsibly, love learning, and balance hard work with play.</p></div>
+      <div><h3>Our mission</h3><p>To teach universal values and good morals along with courage, self-confidence and an understanding of rights and duties. We believe every human life is sacred and every person deserves dignity, whatever their age, sex, colour, creed, nationality or religion. We teach in an open, encouraging way that helps children think and act for themselves.</p></div>
+    </div>
+  </div></section>
+  <section class="wash"><div class="wrap">
+    <h2>Values we nurture</h2>
+    <ul class="values">${['Respect for every person','Courage','Self-confidence','Responsibility','Curiosity','Reflection','Flexibility','Independence','Self-discipline','Respect for others\u2019 views'].map(v=>`<li>${v}</li>`).join('')}</ul>
+  </div></section>`;
+},
+
+principal(){ return head("Principal's message",'',[['About us','#/about']]) + `
+  <section><div class="wrap split" style="align-items:start">
+    <img class="msg-img" src="${IMG.principal}" alt="Message from the Principal of St. Mary's High School, Narsampet">
+    <div class="stack">
+      <h2>A word from the Principal</h2>
+      <p class="lede">The Principal shares her hopes for our students and families this year.</p>
+      <p>Tap the image to read it full size.</p>
+      <button class="btn btn-primary" data-open-principal>Read full size</button>
+    </div>
+  </div></section>`;
+},
+
+facilities(){ return head('Facilities','Everything a child needs for a full school day, under one roof.',[['About us','#/about']]) + `
+  <section><div class="wrap">
+    <div class="facilities" style="margin-top:0">${FAC.map(facility).join('')}</div>
+  </div></section>
+  <section class="wash"><div class="wrap split">
+    <div class="photo"><img src="${IMG.campus}" alt="School campus" loading="lazy"></div>
+    <div class="stack"><h2>Come and see the campus</h2><p>The best way to know a school is to walk through it. Call the office to plan a visit with your child.</p>
+    <div class="row"><a class="btn btn-primary" href="#/contact">Plan a visit</a><a class="btn btn-line" href="tel:+918008838483">Call 80088 38483</a></div></div>
+  </div></section>`;
+},
+
+events(){ return head('Events and news','Sports, NCC and everything in between.') + `
+  <section><div class="wrap"><div class="cards">${EVENTS.map(storyCard).join('')}</div></div></section>`;
+},
+
+event(id){
+  const i = EVENTS.findIndex(e=>e.id===id); const e = EVENTS[i];
+  if(!e) return PAGES.notfound();
+  SETS[e.id] = e.photos;
+  const prev = EVENTS[i-1], next = EVENTS[i+1];
+  return head(e.title, e.when, [['Events','#/events']]) + `
+  <section><div class="wrap">
+    <img class="cover" src="${e.cover}" alt="">
+    <h2>${e.heading}</h2>
+    ${e.quote?`<p class="quote">${e.quote}</p>`:''}
+    <p class="lede" style="margin-bottom:1.5rem">${e.photos.length} photos. Tap any photo to see it full size, then use the arrow keys or swipe.</p>
+    <div class="masonry">${thumbs(e.id, e.photos)}</div>
+    <div class="pager">
+      ${prev?`<a class="btn btn-line" href="#/events/${prev.id}">Newer: ${SHORT[prev.id]}</a>`:'<span></span>'}
+      ${next?`<a class="btn btn-line" href="#/events/${next.id}">Older: ${SHORT[next.id]}</a>`:'<a class="btn btn-line" href="#/events">All events</a>'}
+    </div>
+  </div></section>`;
+},
+
+gallery(){ return head('Photo gallery','Moments from our sports meet, NCC camp and campus life.') + `
+  <section><div class="wrap">
+    <div class="filters" role="group" aria-label="Filter photos">
+      <button data-f="all" aria-pressed="true">All photos</button>
+      ${EVENTS.map(e=>`<button data-f="${e.id}" aria-pressed="false">${SHORT[e.id]}</button>`).join('')}
+    </div>
+    <div class="masonry" id="gal"></div>
+    <p class="center"><button class="btn btn-primary" id="more">Show more photos</button></p>
+  </div></section>`;
+},
+
+disclosure(){ return head('Mandatory disclosure','Official documents for parents and the affiliating board.') + `
+  <section><div class="wrap">
+    <ul class="docs">${DOCS.map(d=>`<li><a href="#/doc/${d.id}">${DOC_ICON}<span>${d.name}<small>${d.note}</small></span></a></li>`).join('')}</ul>
+  </div></section>`;
+},
+
+doc(id){
+  const d = DOCS.find(x=>x.id===id); if(!d) return PAGES.notfound();
+  const mobile = matchMedia('(max-width:820px)').matches;
+  const src = mobile ? 'https://docs.google.com/gview?embedded=1&url='+encodeURIComponent(d.url) : d.url+'#view=FitH';
+  return head(d.name, d.note, [['Mandatory disclosure','#/disclosure']]) + `
+  <section><div class="wrap">
+    <div class="toolbar">
+      <a class="btn btn-line" href="#/disclosure">All documents</a>
+      <a class="btn btn-primary" href="${d.url}" download>Download PDF</a>
+    </div>
+    <div class="viewer"><iframe src="${src}" title="${d.name}"></iframe></div>
+    <ul class="docs" style="margin-top:2rem">${DOCS.filter(x=>x.id!==id).map(x=>`<li><a href="#/doc/${x.id}">${DOC_ICON}<span>${x.name}<small>${x.note}</small></span></a></li>`).join('')}</ul>
+  </div></section>`;
+},
+
+admissions(){ return head('Admissions','Admissions are open from Nursery to Class 10.') + `
+  <section><div class="wrap split" style="align-items:start">
+    <div class="stack">
+      <h2>How to join</h2>
+      <ol class="steps">
+        <li><div><h3>Send an enquiry</h3><p>Fill in the form or call the office. We'll tell you about seats in your child's class.</p></div></li>
+        <li><div><h3>Visit the school</h3><p>Meet the staff and see the classrooms with your child.</p></div></li>
+        <li><div><h3>Collect and submit the form</h3><p>The office will tell you which documents to bring for your child's class.</p></div></li>
+        <li><div><h3>Confirm admission</h3><p>Pay the fees as per the <a href="#/doc/fee">fee structure</a> and your child's seat is confirmed.</p></div></li>
+      </ol>
+      <div class="row" style="margin-top:1.5rem"><a class="btn btn-line" href="#/doc/fee">View fee structure</a><a class="btn btn-line" href="#/doc/calendar">Academic calendar</a></div>
+    </div>
+    ${form('admission')}
+  </div></section>`;
+},
+
+contact(){ return head('Contact us','The school office is happy to answer questions from parents.') + `
+  <section><div class="wrap contact">
+    <div>
+      <h2>Reach the office</h2>
+      <dl>
+        <dt>Address</dt><dd>St. Mary's High School, Maheshwaram,<br>Narsampet, Warangal, Telangana 506132</dd>
+        <dt>Phone</dt><dd><a href="tel:+918008838483">+91 80088 38483</a><br><a href="tel:+919951819251">+91 99518 19251</a></dd>
+        <dt>Email</dt><dd><a href="mailto:contact@stmaryshighschoolnspt.in">contact@stmaryshighschoolnspt.in</a></dd>
+      </dl>
+    </div>
+    <div class="map"><iframe title="Map of St. Mary's High School, Narsampet" loading="lazy" src="https://www.google.com/maps?q=St+Mary%27s+High+School+Narsampet+Warangal+506132&output=embed"></iframe></div>
+  </div></section>
+  <section class="wash"><div class="wrap" style="max-width:820px">
+    <h2>Send us a message</h2>${form('contact')}
+  </div></section>`;
+},
+
+notfound(){ return head('Page not found','') + `<section><div class="wrap"><p class="lede">This page doesn't exist. Go back to the <a href="#/">home page</a>.</p></div></section>`; }
+};
+
+function form(kind){
+  const adm = kind==='admission';
+  return `<form class="form" novalidate data-kind="${kind}">
+    <h3 class="full">${adm?'Admission enquiry':'Your message'}</h3>
+    <div><label for="f-name">Parent's name</label><input id="f-name" name="name" autocomplete="name" required><p class="err"></p></div>
+    <div><label for="f-phone">Phone number</label><input id="f-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" required><p class="err"></p></div>
+    ${adm?`<div><label for="f-child">Child's name</label><input id="f-child" name="child" required><p class="err"></p></div>
+    <div><label for="f-class">Class applying for</label><select id="f-class" name="class" required>
+      <option value="">Choose a class</option>${['Nursery','Jr. KG','Sr. KG','Class 1','Class 2','Class 3','Class 4','Class 5','Class 6','Class 7','Class 8','Class 9','Class 10'].map(c=>`<option>${c}</option>`).join('')}
+    </select><p class="err"></p></div>`:''}
+    <div class="full"><label for="f-msg">${adm?'Anything else we should know (optional)':'Message'}</label><textarea id="f-msg" name="msg" rows="4" ${adm?'':'required'}></textarea><p class="err"></p></div>
+    <div class="full row"><button class="btn btn-primary" type="submit" value="wa">Send on WhatsApp</button><button class="btn btn-line" type="submit" value="mail">Send by email</button></div>
+    <p class="ok" role="status"></p>
+  </form>`;
+}
+
+/* ============ HERO SLIDESHOW ============ */
+function initHero(){
+  const imgs = [...document.querySelectorAll('.slides img')], pips = [...document.querySelectorAll('.pips button')];
+  if(!imgs.length) return;
+  let n = 0;
+  const go = k => { imgs[n].classList.remove('on'); pips[n].setAttribute('aria-current',false);
+    n = (k+imgs.length)%imgs.length; imgs[n].classList.add('on'); pips[n].setAttribute('aria-current',true); };
+  const reduce = matchMedia('(prefers-reduced-motion:reduce)').matches;
+  const restart = () => { clearInterval(slideTimer); if(!reduce) slideTimer = setInterval(()=>go(n+1), 6000); };
+  pips.forEach((p,i)=>p.onclick=()=>{ go(i); restart(); });
+  restart();
+}
+
+/* ============ MENU ============ */
+const menu = document.getElementById('menu'), toggle = document.querySelector('.toggle'), scrim = document.getElementById('scrim');
+const dds = menu.querySelectorAll('details');
+function setMenu(open){
+  menu.classList.toggle('open',open); scrim.classList.toggle('show',open);
+  document.body.classList.toggle('lock',open); toggle.setAttribute('aria-expanded',open);
+  if(open) menu.querySelector('.close').focus();
+}
+toggle.onclick = () => setMenu(true);
+menu.querySelector('.close').onclick = () => { setMenu(false); toggle.focus(); };
+scrim.onclick = () => setMenu(false);
+document.addEventListener('keydown',e=>{ if(e.key==='Escape'){ if(menu.classList.contains('open')) setMenu(false); dds.forEach(d=>d.open=false); } });
+dds.forEach(d=>d.addEventListener('toggle',()=>{ if(d.open) dds.forEach(o=>o!==d&&(o.open=false)); }));
+document.addEventListener('click',e=>{ if(!e.target.closest('.menu details')) dds.forEach(d=>d.open=false); });
+/* On desktop, open dropdowns on hover too */
+const hoverable = matchMedia('(hover:hover) and (min-width:981px)');
+dds.forEach(d=>{
+  let t;
+  d.parentElement.addEventListener('mouseenter',()=>{ if(hoverable.matches){ clearTimeout(t); d.open=true; } });
+  d.parentElement.addEventListener('mouseleave',()=>{ if(hoverable.matches){ t=setTimeout(()=>d.open=false,150); } });
+});
+
+/* ============ ROUTER ============ */
+const TITLES = {'':'Home',about:'Our school',vision:'Vision and mission',principal:"Principal's message",facilities:'Facilities',events:'Events and news',gallery:'Photo gallery',disclosure:'Mandatory disclosure',admissions:'Admissions',contact:'Contact us'};
+function render(){
+  clearInterval(slideTimer);
+  const [p='', id] = location.hash.replace(/^#\/?/,'').split('/');
+  SETS = {};
+  let html;
+  if(p==='events' && id) html = PAGES.event(id);
+  else if(p==='doc') html = PAGES.doc(id);
+  else if(p==='') html = PAGES.home();
+  else html = (PAGES[p]||PAGES.notfound)();
+  app.innerHTML = html;
+  const ev = EVENTS.find(e=>e.id===id), dc = DOCS.find(d=>d.id===id);
+  document.title = (ev?ev.title:dc?dc.name:TITLES[p]||'Page not found') + " | St. Mary's High School, Narsampet";
+  menu.querySelectorAll('[data-r]').forEach(a=>{
+    const r = a.dataset.r.split(' ');
+    a.classList.toggle('active', p==='' ? a.dataset.r==='' : r.includes(p));
+  });
+  dds.forEach(d=>d.open=false);
+  setMenu(false);
+  window.scrollTo({top:0,behavior:'instant'});
+  if(p==='') initHero();
+  if(p==='gallery') initGallery();
+  bindForms();
+}
+
+/* ============ GALLERY ============ */
+function initGallery(){
+  let filter='all', shown=24;
+  const gal = document.getElementById('gal'), more = document.getElementById('more');
+  const list = () => filter==='all' ? EVENTS.flatMap(e=>e.photos) : EVENTS.find(e=>e.id===filter).photos;
+  const draw = () => { const l = list(); SETS.gallery = l; gal.innerHTML = thumbs('gallery', l, 0, Math.min(shown,l.length)); more.hidden = shown >= l.length; more.textContent = `Show more photos (${l.length - Math.min(shown,l.length)} left)`; };
+  document.querySelectorAll('.filters button').forEach(b=>b.onclick=()=>{
+    document.querySelectorAll('.filters button').forEach(x=>x.setAttribute('aria-pressed', x===b));
+    filter=b.dataset.f; shown=24; draw();
+  });
+  more.onclick=()=>{shown+=24; draw();};
+  draw();
+}
+
+/* ============ LIGHTBOX ============ */
+const lb = document.getElementById('lb'), lbImg = lb.querySelector('img'), lbCap = lb.querySelector('.cap');
+let cur = [], idx = 0, lastFocus;
+function show(){ lbImg.src = cur[idx]; lbCap.textContent = `${idx+1} of ${cur.length}`; lb.querySelector('.prev').hidden = lb.querySelector('.next').hidden = cur.length<2; }
+function openLB(list,i){ lastFocus=document.activeElement; cur=list; idx=i; show(); lb.classList.add('open'); document.body.classList.add('lock'); lb.querySelector('.x').focus(); }
+function closeLB(){ lb.classList.remove('open'); document.body.classList.remove('lock'); lastFocus&&lastFocus.focus(); }
+const step = d => { idx=(idx+d+cur.length)%cur.length; show(); };
+lb.querySelector('.x').onclick=closeLB;
+lb.querySelector('.prev').onclick=()=>step(-1);
+lb.querySelector('.next').onclick=()=>step(1);
+lb.addEventListener('click',e=>{ if(e.target===lb) closeLB(); });
+document.addEventListener('keydown',e=>{ if(!lb.classList.contains('open'))return;
+  if(e.key==='Escape')closeLB(); if(e.key==='ArrowRight')step(1); if(e.key==='ArrowLeft')step(-1); });
+let sx=0; lb.addEventListener('touchstart',e=>sx=e.touches[0].clientX,{passive:true});
+lb.addEventListener('touchend',e=>{const dx=e.changedTouches[0].clientX-sx; if(Math.abs(dx)>50) step(dx<0?1:-1);});
+app.addEventListener('click',e=>{
+  const t = e.target.closest('.thumb'); if(t){ openLB(SETS[t.dataset.set], +t.dataset.i); return; }
+  if(e.target.closest('.msg-img,[data-open-principal]')) openLB([IMG.principal],0);
+});
+
+/* ============ FORMS ============ */
+function bindForms(){
+  document.querySelectorAll('form.form').forEach(f=>{
+    f.addEventListener('submit',e=>{
+      e.preventDefault();
+      const how = e.submitter ? e.submitter.value : 'wa';
+      let ok = true;
+      f.querySelectorAll('[required]').forEach(el=>{
+        const err = el.parentElement.querySelector('.err'); let m='';
+        if(!el.value.trim()) m = 'Please fill this in.';
+        else if(el.type==='tel' && el.value.replace(/\D/g,'').length<10) m = 'Enter a 10-digit phone number.';
+        err.textContent = m; el.setAttribute('aria-invalid', !!m); if(m) ok=false;
+      });
+      if(!ok){ f.querySelector('[aria-invalid="true"]').focus(); return; }
+      const v = n => (f.elements[n]?.value||'').trim();
+      const adm = f.dataset.kind==='admission';
+      const text = adm
+        ? `Admission enquiry\nParent: ${v('name')}\nPhone: ${v('phone')}\nChild: ${v('child')}\nClass: ${v('class')}${v('msg')?`\nNote: ${v('msg')}`:''}`
+        : `Message from ${v('name')} (${v('phone')})\n${v('msg')}`;
+      if(how==='mail') location.href = `mailto:contact@stmaryshighschoolnspt.in?subject=${encodeURIComponent(adm?'Admission enquiry':'Message from a parent')}&body=${encodeURIComponent(text)}`;
+      else window.open(`https://wa.me/919951819251?text=${encodeURIComponent(text)}`,'_blank','noopener');
+      const okEl = f.querySelector('.ok');
+      okEl.textContent = how==='mail' ? 'Your email app has opened with the message ready. Press send to deliver it.' : 'WhatsApp has opened with your message ready. Press send to deliver it.';
+      okEl.style.display='block';
+    });
+  });
+}
+
+/* ============ SCROLL ============ */
+const topBtn = document.querySelector('.fab .top'), hdr = document.getElementById('hdr');
+addEventListener('scroll',()=>{ topBtn.classList.toggle('show', scrollY>600); hdr.classList.toggle('scrolled', scrollY>10); },{passive:true});
+topBtn.onclick = () => scrollTo({top:0,behavior:'smooth'});
+addEventListener('hashchange', render);
+render();
+</script>
+</body>
+</html>
